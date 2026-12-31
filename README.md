@@ -1,4 +1,4 @@
-# YOLOv11 Classroom Behavior Pipeline
+# YOLOv11 Classroom Behavior Analysis · Script-Based Pipeline
 
 Multi-stage classroom behavior analysis based on YOLOv11 pose estimation + object detection + temporal logic + ASR alignment + visualization.
 
